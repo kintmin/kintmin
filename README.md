@@ -26,7 +26,7 @@
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [JellyTube](https://github.com/kintmin/JellyTube) | yt-dlp 기반 음원 다운로드 및 재생 Android 앱. Python-Android 브릿지, WorkManager 연속 다운로드, KMP Desktop과 NSD 로컬 통신, Rust(wgpu) 연동 | Kotlin, Compose, KMP, Ktor, Rust, wgpu |
+| [JellyTube](https://github.com/kintmin/JellyTube) | 가사 동기화 음악 앱. KMP + Compose Multiplatform으로 Android/iOS 화면 공유, Rust wgpu 렌더러로 감상모드 이펙트 구현 (WGSL 셰이더 한 벌을 양 플랫폼 공유), KMP Desktop과 NSD 로컬 파일 전송 | Kotlin, KMP, Compose Multiplatform, Ktor, Rust, wgpu |
 | [ibeacon_plugin](https://github.com/p-cube-plus/ibeacon_plugin) | BLE 비콘 Flutter 플러그인. Android, iOS 네이티브 코드 직접 구현 | Kotlin, Swift, Flutter |
 | [Pcube+](https://github.com/p-cube-plus/p-cube-plus-application) | 동아리 출석체크 및 회비 관리 iOS/Android 앱 | Flutter |
 | [Project-MetaDogs](https://github.com/kintmin/Project-MetaDogs) | 2023 제15회 창의설계경진대회 대상 (1등상). Oculus VR 손동작 전처리와 제스처 인식, ML Agent 강화학습 | Unity, C# |
