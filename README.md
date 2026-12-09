@@ -3,7 +3,7 @@
 **실기기에서 생기는 문제를 로그로 재현하고, 근본 원인까지 추적합니다.**
 
 결제 단말(키오스크, 무인수납기) 앱, 저성능 태블릿에서 도는 병원 차팅 앱, 100시간 이상 상주하는 포그라운드 서비스를 가진 MAU 30만 헬스케어 앱을 운영해 왔습니다.<br>
-전능아이티(주) 개발2팀 모바일 파트장 (2025.04 ~)
+전능아이티 개발2팀 모바일 파트장 (2025.04 ~)
 
 <br>
 
@@ -26,7 +26,7 @@
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [JellyTube](https://github.com/kintmin/JellyTube) | yt-dlp 기반 음원 다운로드 및 재생 Android 앱. Python-Android 브릿지, WorkManager 연속 다운로드, KMP Desktop과 NSD 로컬 통신 | Kotlin, Compose, KMP, Ktor |
+| [JellyTube](https://github.com/kintmin/JellyTube) | yt-dlp 기반 음원 다운로드 및 재생 Android 앱. Python-Android 브릿지, WorkManager 연속 다운로드, KMP Desktop과 NSD 로컬 통신, Rust(wgpu) 연동 | Kotlin, Compose, KMP, Ktor, Rust, wgpu |
 | [ibeacon_plugin](https://github.com/p-cube-plus/ibeacon_plugin) | BLE 비콘 Flutter 플러그인. Android, iOS 네이티브 코드 직접 구현 | Kotlin, Swift, Flutter |
 | [Pcube+](https://github.com/p-cube-plus/p-cube-plus-application) | 동아리 출석체크 및 회비 관리 iOS/Android 앱 | Flutter |
 | [Project-MetaDogs](https://github.com/kintmin/Project-MetaDogs) | 2023 제15회 창의설계경진대회 대상 (1등상). Oculus VR 손동작 전처리와 제스처 인식, ML Agent 강화학습 | Unity, C# |
@@ -35,18 +35,15 @@
 
 ### 기술
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white)
-![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![KMP](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Firebase](https://img.shields.io/badge/Crashlytics-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
-
-- 디버깅 도구: LeakCanary, Android Studio Memory Profiler, Macrobenchmark, Play Console Android Vitals
-- 관심 분야: AOSP, Android Framework, HAL
+| 분류 | 스택 |
+|---|---|
+| Language | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| Android | ![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white) ![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) |
+| Cross-platform | ![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
+| CI/CD | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| 모니터링 / 분석 | ![Crashlytics](https://img.shields.io/badge/Crashlytics-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) ![Elastic](https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white) |
+| 디버깅 도구 | LeakCanary, Android Studio Memory Profiler, Macrobenchmark, Play Console Android Vitals |
+| 관심 분야 | AOSP, Android Framework, HAL |
 
 <br>
 
